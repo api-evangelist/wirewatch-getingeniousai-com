@@ -84,16 +84,23 @@ Everything profiled for WireWatch (Ingenious AI) is published on APIs.io rather 
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [WireWatch (Ingenious AI) Agentic Access](https://apis.io/agentic-access/wirewatch-getingeniousai-com/wirewatch-getingeniousai-com-agentic-access/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
 
 - [WireWatch (Ingenious AI) API Rules](https://apis.io/rules/wirewatch-getingeniousai-com/wirewatch-getingeniousai-com-rules/)
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [WireWatch (Ingenious AI) Authentication](https://apis.io/security/wirewatch-getingeniousai-com/wirewatch-getingeniousai-com-authentication/)
 - [WireWatch (Ingenious AI) Domain Security](https://apis.io/security/wirewatch-getingeniousai-com/wirewatch-getingeniousai-com-domain-security/)
 
 #### Plans and pricing (1)
@@ -115,26 +122,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 42.6** — developing · rubric 0.27.0 · scored 2026-11-17
+**Kin Score 36.1** — thin · rubric 0.28.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
-| Contract quality | 31.2 |
+| Discoverability | 67.9 |
+| Contract quality | 0.0 |
 | Contract governance | 65.5 |
-| Operational transparency | 10.5 |
-| Developer ergonomics | 27.9 |
-| Access clarity | 73.2 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 39.8 |
+| Access clarity | 59.1 |
 
-**Agent readiness 21.0** — agent-aware
+**Agent readiness 15.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | yes |
-| Agentic Access | — |
+| Spec Presence | — |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
-| Auth Clarity | — |
+| Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
@@ -150,10 +157,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | distinct |
+| Operation Distinctiveness | na |
 | MCP Tool Quality | na |
 
-**Regulatory alignment 17.0** — Payments
+**Regulatory alignment 22.3** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/wirewatch-getingeniousai-com/](https://apis.io/providers/wirewatch-getingeniousai-com/).
 
